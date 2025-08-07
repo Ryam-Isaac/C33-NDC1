@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <title>Your Dream Trip</title>
+        <meta charset="utf-8" />
+		<link href="css/global.css" rel="stylesheet" />
+		<script src="js/jquery-1.9.1.min.js"></script>
+		<script src="js/javascript.js"></script>
+	</head>
+	<body>
+		<div id="you-circle"></div>
+		<div id="you-arrow"></div>
+		<div id="you-text">Serez-vous le prochain ?</div>
+		
+		<div class="form-section">
+			<h1>Grand concours CVM : Voyagez dans l'espace</h1>
+			<p>Sky is the limit... hé bien plus maintenant. Participez au concours et courez la chance de gagner un voyage pour 2 à bord de la navette spatiale CVM. </p>
+			<p>Remplissez le formulaire suivant et croisez-vos doigts !</p>
+		<form action ="" method="" >	<!--Action vide =  revient a dire /admin refreche la page-->
+							<!-- action si tu mets un URL tous les informations traites vont se rendre la-bas -->
+		<!--action = destion pour traiter le formulaire ( URL, page web)
+		laisser ca vide revient a dire rappel a la page actuel   -->
+			
+
+		<!-- methode = get ou post  : post affiche les resultats , ( informations sensibles)  -->		
+		<!-- get at the info = par defaut , caches informations sensibles  -->
+		<!-- revenir ici  -->
+		<div class="question">
+				<h2>Quel est votre nom ?</h2>
+				<div>
+						<input type="text" name="nom" required placeholder="5 lettres min" value="Phillipe"> 		<!--(champ texte plusieurs lignes)-->
+					
+						<!--fait reference au champ -->
+						<!-- required = rend obligatoire le remplissage du champ nom -->
+
+						<!--placeholder  : indications ( information pas verification) par rapport au remplissage du champ -->
+					<!--	ul>li*5 typo
+							input:text il faut juste enlever id 
+						   -->
+					
+						<!-- value : tu as preecris quelque chose : si tu mets Phillipe on affiche par defaut Phillippe et le placeholder dont have   -->
+		
+						<!-- une seule ligne -->
+					</div>
+			</div>
+			
+			<div class="question">
+				<h2>Pourquoi voulez-vous aller dans l'espace ?</h2>
+													<!--revenir ici -->
+					<textarea name="raison" rows="5" cols="30" style="width:100%;height:80px;">j'aime le silence</textarea>	
+						
+						<!--il n'y a pas de valeur par defaut il faut l'ecrire-->
+						<!-- textarea enter pour un short cut 
+						 il faut le nombre de colonnes et de lignes  -->
+						<!--il prend en consideration l'espace , agit comme la balise p  -->
+				<div>
+				
+			
+				</div>
+			</div>
+			
+			<div class="question">
+				<h2>Quel est le mot de passe de votre compte banquaire ?</h2>
+				<div>
+					<!-- password pour cacher mdp  -->
+					<input type="password" name="mot-de-passe" >
+				</div>
+			</div>
+
+			<div class="question">
+				<h2>Quel est votre courriel ?</h2>
+				<div>
+					<input type="email" name="courriel">
+					
+				</div>
+			</div>
+
+			<div class="question">
+				<h2>Quel est votre date de naissance ?</h2>
+				<div>
+					<input type="date" name="date">
+				
+				</div>
+			</div>
+			
+			<div class="question">
+				<h2>Aucune question ici...</h2>
+				<div>
+					<!-- cacher un champ ,  -->
+					<input type="hidden" name="langue" value="fr">
+				</div>
+			</div>
+			
+			<div class="question">
+				<h2>Quelle est votre planète préférée ?</h2>
+				<div>
+					<select name="planete" required>
+						<option value = ""> Choisir </option>
+						<option value="1">Mercure</option>
+						<option>Venus</option>
+						<option >Terre</option>
+						<option selected >Mars</option>
+					</select>
+					<!-- selected = valeur par defaut  -->
+					<!-- select et option permet de faire des listes comme ul et ol 
+						value et pratique pour les langues si tu veux
+					-->
+									
+				</div>
+			</div>
+			
+			<div class="question">
+				<h2>Que buvez-vous le matin?</h2>
+				<div>
+					
+					<!--input:radio-->
+					<!-- retour de ligne <div> autour ou display block  -->
+
+					<label style="display: block;"><input type="radio" name="boisson" value="Cafe" >Cafe</label>
+					<label style="display:block;"><input type="radio" name="boisson" value="the">The </label>
+					<label><input type="radio" name="boisson" value="jus-orange">Jus d'orange</label>
+				</div>
+				<!-- boutton qui sont reactifs
+					pour rendre une selection de boutton exclusif il faut qu'il ait le meme nom  
+					il faut mettre une value pour collect as a donnee the answer 
+					-->
+
+					<!-- label permet de selection le text ou le bouton et ca va selection
+					 selection un text comme si tu selectionnais un champ   -->
+			</div>
+			
+			<div class="question">
+				<h2>Quels sont vos intérêts ?</h2>
+				<div>
+					<div>
+
+					<label style="display: block;"><input type="checkbox" name="interests" value="cinema" >cinema</label>
+					<label style="display:block;"><input type="checkbox" name="interests" value="sports">sports </label>
+					<label><input type="checkbox" name="interests" value="Gaming"checked>gaming</label>
+				</div>
+				</div>
+				<!-- checked tu predefinis une reponse en avance  -->
+			</div>
+			
+			<div class="question">
+				<h2>Pour terminer, appuyez sur le bon bouton</h2>
+				<div>
+					
+					<!-- <button type="button" onclick="alert(123)">Envoyer</button> -->
+					<!-- button avec onclick alert(123) : tu peux commencer a mettre du java script dessus 
+					 onclick : un message alert 123 s'affiche -->
+					<!-- reset = remettre a jour les donnes  , de base  -->
+					<!-- submit = envoyer le formulaire ,  -->
+					<!-- doit etre a l'interieur de forme -->
+					 <input type="image" src="images/arrow.png" alt="">
+
+				</div>
+			</div>
+		</div>
+		</form>
+	</body>
+	
+
+</html>
